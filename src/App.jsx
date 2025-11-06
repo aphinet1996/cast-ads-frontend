@@ -50,8 +50,8 @@ const MediaCastingDashboard = () => {
   const [uploadProgress, setUploadProgress] = useState(0);
 
   // API Configuration
-  // const API_BASE = 'http://141.98.17.189:3004';
-  const API_BASE = 'http://localhost:3002';
+  const API_BASE = 'http://141.98.17.189:3004';
+  // const API_BASE = 'http://localhost:3002';
 
   // Initialize socket connection
   useEffect(() => {
